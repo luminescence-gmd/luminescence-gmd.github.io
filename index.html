@@ -1,27 +1,123 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Welcome to nginx!</title>
-<style>
-html { color-scheme: light dark; }
-body { width: 35em; margin: 0 auto;
-font-family: Tahoma, Verdana, Arial, sans-serif; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminescence // Geometry Dash</title>
+    <!-- Loads Pusab from CDN -->
+    <link href="https://fonts.cdnfonts.com/css/pusab" rel="stylesheet">
+    <style>
+        /* Loads your local Oxygene 1 font file from your repo */
+        @font-face {
+    font-family: 'Oxygene 1';
+    src: url('OXYGENE1.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Banner & Thick Black Divider */
+        header {
+            width: 100%;
+            text-align: center;
+            padding: 22px 16px 16px;
+            border-bottom: 14px solid #000000;
+        }
+
+        header h1 {
+            font-family: 'Pusab', sans-serif;
+            font-size: clamp(2.2rem, 5.5vw, 4.4rem);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.1;
+        }
+
+        /* Main Content Area */
+        main {
+            flex: 1;
+            max-width: 960px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 70px 24px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Oxygene 1 Intro Bio */
+        .bio {
+            font-family: 'Oxygene 1', monospace;
+            font-size: clamp(1.3rem, 2.3vw, 1.85rem);
+            line-height: 1.75;
+            text-transform: uppercase;
+            text-align: left;
+            max-width: 860px;
+            margin-bottom: 110px;
+        }
+
+        /* 4 Chunky Square Link Boxes */
+        .links-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: clamp(20px, 5vw, 55px);
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .link-box {
+            width: 170px;
+            height: 170px;
+            border: 14px solid #000000;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 12px;
+            text-decoration: none;
+            color: #000000;
+            background-color: #ffffff;
+            font-family: 'Pusab', sans-serif;
+            font-size: 1.45rem;
+            line-height: 1.2;
+            text-transform: uppercase;
+            transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .link-box:hover {
+            background-color: #000000;
+            color: #ffffff;
+            transform: translateY(-6px);
+        }
+    </style>
 </head>
 <body>
-<h1>Welcome to nginx!</h1>
-<p>If you see this page, nginx is successfully installed and working.
-Further configuration is required for the web server, reverse proxy, 
-API gateway, load balancer, content cache, or other features.</p>
 
-<p>For online documentation and support please refer to
-<a href="https://nginx.org/">nginx.org</a>.<br/>
-To engage with the community please visit
-<a href="https://community.nginx.org/">community.nginx.org</a>.<br/>
-For enterprise grade support, professional services, additional 
-security features and capabilities please refer to
-<a href="https://f5.com/nginx">f5.com/nginx</a>.</p>
+    <header>
+        <h1>RANDOM ASS TOP TEXT</h1>
+    </header>
 
-<p><em>Thank you for using nginx.</em></p>
+    <main>
+        <p class="bio">
+            HELLO! I'M LUMINESCENCE! I MAKE GEOMETRY DASH LEVELS AND I MAKE COMMISSIONS! IF YOU WANT ME TO COMMISSION A PART IN A LEVEL, DM ME AT @NICOFELXIGD ON DISCORD.
+        </p>
+
+        <div class="links-grid">
+            <a href="https://gdbrowser.com/u/nicofelxi" target="_blank" rel="noopener noreferrer" class="link-box">GD<br>BROWSER</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="link-box">YOU<br>TUBE</a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="link-box">TWITTER</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link-box">GITHUB<br>REPO</a>
+        </div>
+    </main>
+
 </body>
 </html>
